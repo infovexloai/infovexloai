@@ -2,7 +2,7 @@
 
 \<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=27&pause=1000&color=795BFF&center=true&vCenter=true&width=800&lines=Designing+Intelligent+Growth+Systems;AI+Automation+%7C+AI+Agents+%7C+Digital+Innovation;Engineering+Smarter+Business+Solutions;Turning+Ideas+Into+Scalable+Technology](https://readme-typing-svg.demolab.com?font=Inter\&weight=600\&size=27\&pause=1000\&color=795BFF\&center=true\&vCenter=true\&width=800\&lines=Designing+Intelligent+Growth+Systems;AI+Automation+%7C+AI+Agents+%7C+Digital+Innovation;Engineering+Smarter+Business+Solutions;Turning+Ideas+Into+Scalable+Technology)" alt="Vexlo - Intelligent Growth Engineered" /> \</p>
 
-\<p align="center">   \<strong>AI-POWERED GROWTH & AUTOMATION COMPANY\</strong>   \<br/>   Engineering intelligent digital solutions that help businesses innovate, automate, and scale. \</p>
+\<p align="center">   \<strong>AI-POWERED GROWTH \&amp; AUTOMATION COMPANY\</strong>   \<br/>   Engineering intelligent digital solutions that help businesses innovate, automate, and scale. \</p>
 
 \<p align="center">   \<a href="[https://vexlo.in](https://vexlo.in)">     \<img src="[https://img.shields.io/badge/Official%20Website-vexlo.in-795BFF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Official%20Website-vexlo.in-795BFF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Official Website"/>   \</a>   \<a href="[https://github.com/vexlo-hq](https://github.com/vexlo-hq)">     \<img src="[https://img.shields.io/badge/Official%20Organization-Vexlo%20HQ-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Official%20Organization-Vexlo%20HQ-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Vexlo GitHub Organization"/>   \</a>   \<a href="mailto\:info\@vexlo.in">     \<img src="[https://img.shields.io/badge/Business%20Inquiries-Contact%20Us-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Business%20Inquiries-Contact%20Us-0EA5E9?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Contact Vexlo"/>   \</a> \</p>
 
@@ -131,7 +131,7 @@ We aim to collaborate with organizations and individuals looking to build, impro
 
 ## 🔭 Innovation & Development Focus
 
-Our ongoing areas of exploration include:
+Our areas of exploration include:
 
 - Intelligent AI-powered business tools
 - Autonomous and task-oriented AI agents
