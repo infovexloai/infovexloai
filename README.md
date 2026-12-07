@@ -1,12 +1,34 @@
 # VEXLO | Intelligent Growth. Engineered.
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=27&pause=1000&color=795BFF&center=true&vCenter=true&width=800&lines=Designing+Intelligent+Growth+Systems;AI+Automation+%7C+AI+Agents+%7C+Digital+Innovation;Engineering+Smarter+Business+Solutions;Turning+Ideas+Into+Scalable+Technology](https://readme-typing-svg.demolab.com?font=Inter\&weight=600\&size=27\&pause=1000\&color=795BFF\&center=true\&vCenter=true\&width=800\&lines=Designing+Intelligent+Growth+Systems;AI+Automation+%7C+AI+Agents+%7C+Digital+Innovation;Engineering+Smarter+Business+Solutions;Turning+Ideas+Into+Scalable+Technology)" alt="Vexlo - Intelligent Growth Engineered" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=27&amp;pause=1000&amp;color=795BFF&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Designing+Intelligent+Growth+Systems;AI+Automation+%7C+AI+Agents+%7C+Digital+Innovation;Engineering+Smarter+Business+Solutions;Turning+Ideas+Into+Scalable+Technology" alt="Vexlo — Intelligent Growth. Engineered." />
+</p>
 
-\<p align="center">   \<strong>AI-POWERED GROWTH \&amp; AUTOMATION COMPANY\</strong>   \<br/>   Engineering intelligent digital solutions that help businesses innovate, automate, and scale. \</p>
+<p align="center">
+  <strong>AI-POWERED GROWTH &amp; AUTOMATION COMPANY</strong>
+  <br />
+  Engineering intelligent digital solutions that help businesses innovate, automate, and scale.
+</p>
 
-\<p align="center">   \<a href="[https://vexlo.in](https://vexlo.in)">     \<img src="[https://img.shields.io/badge/Official%20Website-vexlo.in-795BFF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Official%20Website-vexlo.in-795BFF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Official Website"/>   \</a>   \<a href="[https://github.com/vexlo-hq](https://github.com/vexlo-hq)">     \<img src="[https://img.shields.io/badge/Official%20Organization-Vexlo%20HQ-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Official%20Organization-Vexlo%20HQ-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Vexlo GitHub Organization"/>   \</a>   \<a href="mailto\:info\@vexlo.in">     \<img src="[https://img.shields.io/badge/Business%20Inquiries-Contact%20Us-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Business%20Inquiries-Contact%20Us-0EA5E9?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Contact Vexlo"/>   \</a> \</p>
+<p align="center">
+  <a href="https://vexlo.in">
+    <img src="https://img.shields.io/badge/Website-vexlo.in-795BFF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Visit the Vexlo website" />
+  </a>
+  <a href="https://github.com/vexlo-hq">
+    <img src="https://img.shields.io/badge/GitHub-Vexlo%20HQ-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Visit the Vexlo HQ GitHub organization" />
+  </a>
+  <a href="mailto:info@vexlo.in">
+    <img src="https://img.shields.io/badge/Contact-Business%20Inquiries-0EA5E9?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Contact Vexlo for business inquiries" />
+  </a>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Artificial%20Intelligence-Innovation-795BFF?style=flat-square](https://img.shields.io/badge/Artificial%20Intelligence-Innovation-795BFF?style=flat-square)" alt="Artificial Intelligence"/>   \<img src="[https://img.shields.io/badge/Intelligent-Automation-0EA5E9?style=flat-square](https://img.shields.io/badge/Intelligent-Automation-0EA5E9?style=flat-square)" alt="Automation"/>   \<img src="[https://img.shields.io/badge/Digital-Engineering-10B981?style=flat-square](https://img.shields.io/badge/Digital-Engineering-10B981?style=flat-square)" alt="Digital Engineering"/>   \<img src="[https://img.shields.io/badge/Business-Growth-F59E0B?style=flat-square](https://img.shields.io/badge/Business-Growth-F59E0B?style=flat-square)" alt="Business Growth"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-Innovation-795BFF?style=flat-square" alt="Artificial intelligence" />
+  <img src="https://img.shields.io/badge/Intelligent-Automation-0EA5E9?style=flat-square" alt="Intelligent automation" />
+  <img src="https://img.shields.io/badge/Digital-Engineering-10B981?style=flat-square" alt="Digital engineering" />
+  <img src="https://img.shields.io/badge/Business-Growth-F59E0B?style=flat-square" alt="Business growth" />
+  <img src="https://img.shields.io/badge/Technology-Innovation-6366F1?style=flat-square" alt="Technology innovation" />
+</p>
 
 ---
 
@@ -14,11 +36,9 @@
 
 **Vexlo** is an AI-powered growth and automation company focused on engineering intelligent digital solutions for modern businesses.
 
-We bring together Artificial Intelligence, intelligent automation, software engineering, and digital growth strategies to transform business challenges into scalable technology solutions.
+We combine artificial intelligence, intelligent automation, software engineering, and digital growth strategies to transform business challenges into scalable technology solutions.
 
-Our work focuses on helping startups, founders, and growing businesses improve operational efficiency, adopt emerging technologies, streamline workflows, and build stronger digital foundations.
-
-From custom AI agents and automated business workflows to modern applications, integrated platforms, and digital growth systems, we aim to create technology that delivers meaningful business value.
+Our focus is helping startups, founders, and growing businesses improve operational efficiency, streamline workflows, adopt emerging technologies, and build stronger digital foundations.
 
 > **Build smarter. Automate better. Engineer growth.**
 
@@ -30,9 +50,9 @@ To make intelligent technology practical, accessible, and valuable for businesse
 
 To contribute to a future where businesses operate through intelligent systems, connected digital infrastructure, and AI-powered experiences.
 
-We believe the next generation of business growth will be driven by:
+The next generation of business growth may be driven by:
 
-- Artificial Intelligence and intelligent agents
+- Artificial intelligence and intelligent agents
 - Workflow automation and connected systems
 - Modern software engineering
 - Data-driven decision-making
@@ -43,11 +63,7 @@ We believe the next generation of business growth will be driven by:
 
 ## ⚡ Our Capabilities
 
-We work across multiple technology and business domains to design solutions that address real operational and growth challenges.
-
-### 🤖 01. AI & Intelligent Automation
-
-Building intelligent systems that simplify operations and improve productivity.
+### 🤖 AI &amp; Intelligent Automation
 
 - AI-powered business automation
 - Custom AI agents and intelligent assistants
@@ -56,9 +72,7 @@ Building intelligent systems that simplify operations and improve productivity.
 - Recruitment and hiring automation
 - AI-powered business operations
 
-### 💻 02. Software & Application Engineering
-
-Engineering modern digital products and scalable software solutions.
+### 💻 Software &amp; Application Engineering
 
 - Website design and development
 - Custom web application development
@@ -67,20 +81,16 @@ Engineering modern digital products and scalable software solutions.
 - Application architecture
 - Responsive user experiences
 
-### 📈 03. Digital Growth & Marketing
+### 📈 Digital Growth &amp; Marketing
 
-Helping businesses strengthen their digital presence and growth systems.
-
-- Search Engine Optimization (SEO)
+- Search engine optimization
 - Digital marketing strategies
 - Brand positioning and online presence
 - Content and social media strategies
 - Lead generation systems
 - Conversion-focused digital experiences
 
-### 📊 04. Business Intelligence & Growth Systems
-
-Connecting business operations with technology and actionable insights.
+### 📊 Business Intelligence &amp; Growth Systems
 
 - CRM and lead management systems
 - Business process automation
@@ -91,18 +101,16 @@ Connecting business operations with technology and actionable insights.
 
 ---
 
-## 🧠 Technology & Innovation
+## 🧠 Technology &amp; Innovation
 
-We explore and apply modern technologies across the AI, software, automation, and digital engineering ecosystem.
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Artificial%20Intelligence-795BFF?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Artificial%20Intelligence-795BFF?style=for-the-badge\&logo=openai\&logoColor=white)" alt="Artificial Intelligence"/>
-&#x20; \<img src="[https://img.shields.io/badge/Automation-0EA5E9?style=for-the-badge](https://img.shields.io/badge/Automation-0EA5E9?style=for-the-badge)" alt="Automation"/>
-&#x20; \<img src="[https://img.shields.io/badge/Cloud%20Computing-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white](https://img.shields.io/badge/Cloud%20Computing-4285F4?style=for-the-badge\&logo=googlecloud\&logoColor=white)" alt="Cloud Computing"/>
-&#x20; \<img src="[https://img.shields.io/badge/Web%20Engineering-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Web%20Engineering-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Web Engineering"/>
-&#x20; \<img src="[https://img.shields.io/badge/Data%20Analytics-10B981?style=for-the-badge](https://img.shields.io/badge/Data%20Analytics-10B981?style=for-the-badge)" alt="Data Analytics"/>
-&#x20; \<img src="[https://img.shields.io/badge/API%20Integration-111827?style=for-the-badge](https://img.shields.io/badge/API%20Integration-111827?style=for-the-badge)" alt="API Integration"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-795BFF?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="Artificial intelligence" />
+  <img src="https://img.shields.io/badge/Automation-0EA5E9?style=for-the-badge" alt="Automation" />
+  <img src="https://img.shields.io/badge/Cloud%20Computing-4285F4?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=white" alt="Cloud computing" />
+  <img src="https://img.shields.io/badge/Web%20Engineering-2563EB?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Web engineering" />
+  <img src="https://img.shields.io/badge/Data%20Analytics-10B981?style=for-the-badge" alt="Data analytics" />
+  <img src="https://img.shields.io/badge/API%20Integration-111827?style=for-the-badge" alt="API integration" />
+</p>
 
 Our engineering approach prioritizes:
 
@@ -117,21 +125,17 @@ Our engineering approach prioritizes:
 
 ## 🎯 Who We Work With
 
-We aim to collaborate with organizations and individuals looking to build, improve, and scale through technology.
-
-| Audience               | Focus                                    |
-| ---------------------- | ---------------------------------------- |
-| 🚀 Startups            | Building and validating digital products |
-| 💡 Founders            | Automating business operations           |
-| 🏢 Businesses          | AI adoption and digital transformation   |
-| 👨‍💻 Technology Teams | Engineering and system integrations      |
-| 🌱 Growing Companies   | Scalable digital infrastructure          |
+| Audience | Focus |
+| --- | --- |
+| 🚀 Startups | Building and validating digital products |
+| 💡 Founders | Automating business operations |
+| 🏢 Businesses | Exploring AI and digital transformation |
+| 👨‍💻 Technology Teams | Engineering and system integrations |
+| 🌱 Growing Companies | Scalable digital infrastructure |
 
 ---
 
-## 🔭 Innovation & Development Focus
-
-Our areas of exploration include:
+## 🔭 Innovation &amp; Development Focus
 
 - Intelligent AI-powered business tools
 - Autonomous and task-oriented AI agents
@@ -145,9 +149,7 @@ We continuously explore emerging technologies and their practical applications i
 
 ---
 
-## 🤝 Partnerships & Collaboration
-
-We believe meaningful innovation comes from collaboration between people, technology, and businesses.
+## 🤝 Partnerships &amp; Collaboration
 
 We welcome conversations with:
 
@@ -158,79 +160,65 @@ We welcome conversations with:
 - Strategic business partners
 - Organizations exploring AI adoption
 
-Have an idea, a project, or a business challenge?
-
-**Let's explore what we can build together.**
+Have an idea, a project, or a business challenge? **Let's explore what we can build together.**
 
 ---
 
 ## 🌍 Connect With Vexlo
 
-\<p align="center">
-&#x20; \<a href="[https://vexlo.in](https://vexlo.in)">
-&#x20;   \<img src="[https://img.shields.io/badge/Website-vexlo.in-795BFF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-vexlo.in-795BFF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Website"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:info\@vexlo.in">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-info%40vexlo.in-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-info%40vexlo.in-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/vexlo-hq](https://github.com/vexlo-hq)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Vexlo%20HQ-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Vexlo%20HQ-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Organization"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://vexlo.in">
+    <img src="https://img.shields.io/badge/Official%20Website-vexlo.in-795BFF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Visit the official Vexlo website" />
+  </a>
+  <a href="mailto:info@vexlo.in">
+    <img src="https://img.shields.io/badge/Business%20Inquiries-info%40vexlo.in-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Vexlo about a business inquiry" />
+  </a>
+  <a href="https://github.com/vexlo-hq">
+    <img src="https://img.shields.io/badge/GitHub-Vexlo%20HQ-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Visit Vexlo HQ on GitHub" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<strong>Official Website:\</strong> \<a href="[https://vexlo.in](https://vexlo.in)">vexlo.in\</a>
-&#x20; \<br/>
-&#x20; \<strong>Business Inquiries:\</strong> \<a href="mailto\:info\@vexlo.in">info\@vexlo.in\</a>
-&#x20; \<br/>
-&#x20; \<strong>Official GitHub Organization:\</strong> \<a href="[https://github.com/vexlo-hq](https://github.com/vexlo-hq)">github.com/vexlo-hq\</a>
-\</p>
+- **Website:** [vexlo.in](https://vexlo.in)
+- **Business Email:** [info@vexlo.in](mailto:info@vexlo.in)
+- **GitHub Organization:** [github.com/vexlo-hq](https://github.com/vexlo-hq)
 
 ---
 
-## 🏢 Vexlo GitHub Presence
+## 🏢 GitHub Presence
 
-This account serves as a supporting public GitHub presence for Vexlo, complementing our primary company organization.
+This account serves as a **supporting public presence** for Vexlo. The primary destination for company repositories, engineering projects, and organizational activity is the **Vexlo HQ** organization.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/vexlo-hq](https://github.com/vexlo-hq)">
-&#x20;   \<img src="[https://img.shields.io/badge/Primary%20Organization-Vexlo%20HQ-795BFF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Primary%20Organization-Vexlo%20HQ-795BFF?style=for-the-badge\&logo=github\&logoColor=white)" alt="Primary Organization"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/infovexloai](https://github.com/infovexloai)">
-&#x20;   \<img src="[https://img.shields.io/badge/Supporting%20Profile-Info%20Vexlo%20AI-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Supporting%20Profile-Info%20Vexlo%20AI-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Supporting GitHub Profile"/>
-&#x20; \</a>
-\</p>
-
-For official company repositories, projects, and organizational updates, visit our primary GitHub organization:
-
-[**github.com/vexlo-hq**](https://github.com/vexlo-hq)
+| Purpose | Profile |
+| --- | --- |
+| Primary organization | [Vexlo HQ](https://github.com/vexlo-hq) |
+| Supporting profile | [infovexloai](https://github.com/infovexloai) |
 
 ---
 
 ## 📊 GitHub Profile
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=infovexloai&label=Profile%20Views&color=795BFF&style=for-the-badge](https://komarev.com/ghpvc/?username=infovexloai\&label=Profile%20Views\&color=795BFF\&style=for-the-badge)" alt="Vexlo Profile Views"/>
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=infovexloai&amp;label=PROFILE%20VIEWS&amp;color=795BFF&amp;style=for-the-badge" alt="Profile views for infovexloai" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/sponsors/infovexloai](https://github.com/sponsors/infovexloai)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub%20Sponsors-Support%20Our%20Work-DB61A2?style=for-the-badge&logo=githubsponsors&logoColor=white](https://img.shields.io/badge/GitHub%20Sponsors-Support%20Our%20Work-DB61A2?style=for-the-badge\&logo=githubsponsors\&logoColor=white)" alt="Support Vexlo on GitHub Sponsors"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/sponsors/infovexloai">
+    <img src="https://img.shields.io/badge/GitHub%20Sponsors-Support%20Our%20Work-DB61A2?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=white" alt="Support Vexlo through GitHub Sponsors" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<strong>VEXLO\</strong>
-&#x20; \<br/>
-&#x20; \<em>Intelligent Growth. Engineered.\</em>
-&#x20; \<br/>\<br/>
-&#x20; Designing Intelligent Growth Systems.
-&#x20; \<br/>\<br/>
-&#x20; \<a href="[https://vexlo.in](https://vexlo.in)">Website\</a> ·
-&#x20; \<a href="[https://github.com/vexlo-hq](https://github.com/vexlo-hq)">GitHub\</a> ·
-&#x20; \<a href="mailto\:info\@vexlo.in">Contact\</a>
-&#x20; \<br/>\<br/>
-&#x20; \<sub>© Vexlo. All rights reserved.\</sub>
-\</p>
+<p align="center">
+  <strong>VEXLO</strong>
+  <br />
+  <em>Intelligent Growth. Engineered.</em>
+  <br /><br />
+  Designing Intelligent Growth Systems.
+  <br /><br />
+  <a href="https://vexlo.in">Website</a> ·
+  <a href="https://github.com/vexlo-hq">GitHub</a> ·
+  <a href="mailto:info@vexlo.in">Contact</a>
+  <br /><br />
+  <sub>© Vexlo. All rights reserved.</sub>
+</p>
